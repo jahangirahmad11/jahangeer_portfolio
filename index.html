@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Jahangeer Ahmad - Professional Android Developer Portfolio. 3+ years experience designing, deploying, and optimizing high-performance mobile applications.">
+  <meta name="author" content="Jahangeer Ahmad">
+  <title>Jahangeer Ahmad | Android Developer Portfolio</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <!-- Spotlight Cursor Effect -->
+  <div class="spotlight"></div>
+
+  <!-- Background Orbs -->
+  <div class="glow-orb orb-1"></div>
+  <div class="glow-orb orb-2"></div>
+  <div class="glow-orb orb-3"></div>
+
+  <!-- Header / Navigation -->
+  <header>
+    <div class="container nav-container">
+      <a href="#home" class="logo">
+        <!-- SVG Android Icon -->
+        <svg class="logo-icon" viewBox="0 0 24 24">
+          <path d="M6 18c0 .55.45 1 1 1h1v3.5c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5V19h2v3.5c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5V19h1c.55 0 1-.45 1-1V8H6v10zM3.5 8C2.67 8 2 8.67 2 9.5v7c0 .83.67 1.5 1.5 1.5S5 17.33 5 16.5v-7C5 8.67 4.33 8 3.5 8zm17 0c-.83 0-1.5.67-1.5 1.5v7c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5v-7c0-.83-.67-1.5-1.5-1.5zm-5.7-4.3l1.2-1.2a.49.49 0 000-.7.49.49 0 00-.7 0l-1.4 1.4C12.9 3.1 12.5 3 12 3s-.9.1-1.4.2L9.2 1.8a.49.49 0 00-.7 0 .49.49 0 000 .7l1.2 1.2C8.1 4.9 7 6.8 7 9h10c0-2.2-1.1-4.1-2.7-5.3zM9 7.25c-.4 0-.75-.35-.75-.75s.35-.75.75-.75.75.35.75.75-.35.75-.75.75zm6 0c-.4 0-.75-.35-.75-.75s.35-.75.75-.75.75.35.75.75-.35.75-.75.75z"/>
+        </svg>
+        Jahangeer Ahmad<span>.</span>
+      </a>
+      
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/>
+        </svg>
+      </button>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="nav-link active-link">Home</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="https://linkedin.com/in/jahangeer-ahmad-72894b22b" target="_blank" class="nav-btn">Resume / LinkedIn</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home">
+    <div class="container hero-wrapper">
+      <div class="hero-content reveal active">
+        <span class="badge">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+          Available for Android Roles
+        </span>
+        <h2>Hi, I'm Jahangeer Ahmad</h2>
+        <h1>Crafting <span>Android Apps</span> that scale.</h1>
+        <p class="hero-subtitle">
+          Results-driven <strong>Android Developer</strong> with 3+ years of experience designing and deploying production-grade mobile applications on the Google Play Store with <strong>100K+ downloads</strong>. Specialized in Kotlin, Jetpack Compose, and Clean Architecture.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">
+            View My Work
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+          </a>
+          <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+        </div>
+        <div class="social-links">
+          <a href="https://linkedin.com/in/jahangeer-ahmad-72894b22b" target="_blank" class="social-link" aria-label="LinkedIn">
+            <svg class="social-icon" viewBox="0 0 24 24">
+              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.8v8h2.8v-4.87c0-.26.05-.52.12-.7a1.14 1.14 0 0 1 1-.77c.76 0 1 .52 1 1.29v5.05h2.8M6.5 8.37a1.37 1.37 0 1 0 0-2.75 1.37 1.37 0 0 0 0 2.75M8 18.5V10.5H5v8h3z"/>
+            </svg>
+          </a>
+          <a href="mailto:jahangeerahmad1503@gmail.com" class="social-link" aria-label="Email">
+            <svg class="social-icon" viewBox="0 0 24 24">
+              <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+            </svg>
+          </a>
+          <a href="tel:+923056214027" class="social-link" aria-label="Phone">
+            <svg class="social-icon" viewBox="0 0 24 24">
+              <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Phone Simulator Visual (Animated Interactive Graphic) -->
+      <div class="hero-visual reveal">
+        <div class="phone-simulator">
+          <div class="phone-screen">
+            <div class="phone-header">
+              <span>9:41 AM</span>
+              <span>100%</span>
+            </div>
+            <div class="phone-mock-app">
+              <div class="phone-app-card">
+                <div class="phone-app-icon purple">V</div>
+                <div class="phone-app-info">
+                  <div class="phone-app-title">Video Editor</div>
+                  <div class="phone-app-desc">FFmpeg Rendering</div>
+                </div>
+                <button class="phone-btn">Active</button>
+              </div>
+              <div class="phone-app-card">
+                <div class="phone-app-icon green">T</div>
+                <div class="phone-app-info">
+                  <div class="phone-app-title">Translator OCR</div>
+                  <div class="phone-app-desc">ML Kit 100+ Lang</div>
+                </div>
+                <button class="phone-btn">Run</button>
+              </div>
+              <div class="phone-chart">
+                <div class="phone-chart-title">
+                  <span>App Performance</span>
+                  <span>Fast</span>
+                </div>
+                <div class="phone-chart-bar-container">
+                  <div class="phone-chart-row">
+                    <div class="phone-chart-label">Crash Rate</div>
+                    <div class="phone-chart-bar" id="chartBar1"></div>
+                  </div>
+                  <div class="phone-chart-row">
+                    <div class="phone-chart-label">Stability</div>
+                    <div class="phone-chart-bar" id="chartBar2"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Metric Counter section -->
+  <section class="container" style="padding: 2rem 2rem 4rem 2rem;">
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-number">3+</div>
+        <div class="stat-label">Years Experience</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number gradient-cyan">100K+</div>
+        <div class="stat-label">Play Store Downloads</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number gradient-purple">12+</div>
+        <div class="stat-label">Apps Deployed</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number">40%+</div>
+        <div class="stat-label">Bug/Crash Reduction</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Technical Skills Section -->
+  <section id="skills" class="container reveal">
+    <div class="section-title-wrapper">
+      <span class="section-subtitle">Competence</span>
+      <h2 class="section-title">Technical Expertise</h2>
+    </div>
+    
+    <div class="skills-wrapper">
+      <!-- Category 1: Languages -->
+      <div class="skills-category">
+        <div class="skills-header">
+          <svg class="skills-category-icon" viewBox="0 0 24 24">
+            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H7c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.04-.42 1.99-1.07 2.75z"/>
+          </svg>
+          <h3 class="skills-category-title">Languages</h3>
+        </div>
+        <div class="skills-chips">
+          <span class="skill-chip">Kotlin</span>
+          <span class="skill-chip">Java</span>
+          <span class="skill-chip">Dart</span>
+        </div>
+      </div>
+
+      <!-- Category 2: Architecture -->
+      <div class="skills-category">
+        <div class="skills-header">
+          <svg class="skills-category-icon" viewBox="0 0 24 24">
+            <path d="M12 2c-5.52 0-10 4.48-10 10s4.48 10 10 10 10-4.48 10-10-4.48-10-10-10zm1 18h-2v-6h2v6zm0-8h-2V7h2v5z"/>
+          </svg>
+          <h3 class="skills-category-title">Architecture</h3>
+        </div>
+        <div class="skills-chips">
+          <span class="skill-chip">MVVM</span>
+          <span class="skill-chip">Clean Architecture</span>
+          <span class="skill-chip">Repository Pattern</span>
+          <span class="skill-chip">Single Activity</span>
+        </div>
+      </div>
+
+      <!-- Category 3: UI Development -->
+      <div class="skills-category">
+        <div class="skills-header">
+          <svg class="skills-category-icon" viewBox="0 0 24 24">
+            <path d="M12 2C6.47 2 2 6.47 2 12s4.47 10 10 10 10-4.47 10-10S17.53 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H7c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.04-.42 1.99-1.07 2.75z"/>
+          </svg>
+          <h3 class="skills-category-title">UI Development</h3>
+        </div>
+        <div class="skills-chips">
+          <span class="skill-chip">Jetpack Compose</span>
+          <span class="skill-chip">XML Layouts</span>
+          <span class="skill-chip">Material Design 3</span>
+          <span class="skill-chip">Custom Views</span>
+        </div>
+      </div>
+
+      <!-- Category 4: Jetpack Components -->
+      <div class="skills-category">
+        <div class="skills-header">
+          <svg class="skills-category-icon" viewBox="0 0 24 24">
+            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/>
+          </svg>
+          <h3 class="skills-category-title">Jetpack Components</h3>
+        </div>
+        <div class="skills-chips">
+          <span class="skill-chip">Navigation Component</span>
+          <span class="skill-chip">WorkManager</span>
+          <span class="skill-chip">Paging 3</span>
+          <span class="skill-chip">Room DB</span>
+          <span class="skill-chip">Coroutines & Flow</span>
+          <span class="skill-chip">Data Binding</span>
+        </div>
+      </div>
+
+      <!-- Category 5: Firebase & Network -->
+      <div class="skills-category">
+        <div class="skills-header">
+          <svg class="skills-category-icon" viewBox="0 0 24 24">
+            <path d="M19.36 10.04L20.5 8.9c.1-.1.1-.27 0-.37l-1.41-1.41c-.1-.1-.27-.1-.37 0l-1.14 1.14-1.28-1.28c1.66-1.57 3.9-2.48 6.27-2.48 1.09 0 2.15.2 3.16.57l-1.57 1.57c-.12-.04-.26-.07-.4-.07-.66 0-1.2.54-1.2 1.2s.54 1.2 1.2 1.2 1.2-.54 1.2-1.2c0-.14-.03-.28-.07-.4l1.57-1.57c.37 1.01.57 2.07.57 3.16 0 2.37-.91 4.61-2.48 6.27l-1.28-1.28z"/>
+          </svg>
+          <h3 class="skills-category-title">Firebase & Cloud</h3>
+        </div>
+        <div class="skills-chips">
+          <span class="skill-chip">FCM (Notifications)</span>
+          <span class="skill-chip">Firestore</span>
+          <span class="skill-chip">Realtime Database</span>
+          <span class="skill-chip">Firebase Auth</span>
+          <span class="skill-chip">Retrofit / OkHttp</span>
+        </div>
+      </div>
+
+      <!-- Category 6: Multimedia -->
+      <div class="skills-category">
+        <div class="skills-header">
+          <svg class="skills-category-icon" viewBox="0 0 24 24">
+            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/>
+          </svg>
+          <h3 class="skills-category-title">Multimedia</h3>
+        </div>
+        <div class="skills-chips">
+          <span class="skill-chip">FFmpeg Processing</span>
+          <span class="skill-chip">MediaCodec (HW)</span>
+          <span class="skill-chip">ExoPlayer</span>
+          <span class="skill-chip">CameraX</span>
+          <span class="skill-chip">Google ML Kit OCR</span>
+        </div>
+      </div>
+
+      <!-- Category 7: Monetization -->
+      <div class="skills-category">
+        <div class="skills-header">
+          <svg class="skills-category-icon" viewBox="0 0 24 24">
+            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H7c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.04-.42 1.99-1.07 2.75z"/>
+          </svg>
+          <h3 class="skills-category-title">Monetization</h3>
+        </div>
+        <div class="skills-chips">
+          <span class="skill-chip">Google AdMob</span>
+          <span class="skill-chip">Rewarded & Interstitial</span>
+          <span class="skill-chip">In-App Purchases (IAP)</span>
+          <span class="skill-chip">Play Asset Delivery</span>
+        </div>
+      </div>
+
+      <!-- Category 8: Version & Tools -->
+      <div class="skills-category">
+        <div class="skills-header">
+          <svg class="skills-category-icon" viewBox="0 0 24 24">
+            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/>
+          </svg>
+          <h3 class="skills-category-title">Tools</h3>
+        </div>
+        <div class="skills-chips">
+          <span class="skill-chip">Android Studio</span>
+          <span class="skill-chip">Git / GitHub / Bitbucket</span>
+          <span class="skill-chip">Gradle Build System</span>
+          <span class="skill-chip">ProGuard Optimization</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Showcase Section -->
+  <section id="projects" class="container reveal">
+    <div class="section-title-wrapper">
+      <span class="section-subtitle">Portfolio</span>
+      <h2 class="section-title">Featured Projects</h2>
+    </div>
+
+    <!-- Filter tabs -->
+    <div class="portfolio-filters">
+      <button class="filter-btn active-filter" data-filter="all">All Projects</button>
+      <button class="filter-btn" data-filter="multimedia">Multimedia</button>
+      <button class="filter-btn" data-filter="utilities">Utilities & Tools</button>
+      <button class="filter-btn" data-filter="other">Cross-Platform / Educational</button>
+    </div>
+
+    <!-- Projects Grid -->
+    <div class="projects-grid">
+      <!-- Project 1: Video Editor -->
+      <div class="project-card" data-category="multimedia" data-id="video-editor">
+        <div class="project-card-header">
+          <div class="project-icon-box">
+            <!-- Media Icon -->
+            <svg class="project-icon" viewBox="0 0 24 24">
+              <path d="M4 4h16v12H4V4zm0-2a2 2 0 00-2 2v12a2 2 0 002 2h16a2 2 0 002-2V4a2 2 0 00-2-2H4zm1.5 18a.5.5 0 00-.5.5v1a.5.5 0 00.5.5h13a.5.5 0 00.5-.5v-1a.5.5 0 00-.5-.5h-13zM6 6h12v8H6V6zm2 1.5v5l4.5-2.5L8 7.5z"/>
+            </svg>
+          </div>
+          <div class="project-links-direct">
+            <a href="https://play.google.com/store/apps/details?id=com.videoeditor.videomakerpro.ai" target="_blank" class="project-link-icon-btn" aria-label="Play Store">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19 19H5V5h7V3H5a2 2 0 00-2 2v14a2 2 0 002 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="project-card-body">
+          <h3 class="project-card-title">Video Editor App</h3>
+          <p class="project-card-desc">Comprehensive editing suite using FFmpeg for hardware-accelerated processing: cut, merge, trim, visual filters, and audio overlays.</p>
+          <div class="project-card-tags">
+            <span class="project-tag">Kotlin</span>
+            <span class="project-tag">FFmpeg</span>
+            <span class="project-tag">MediaCodec</span>
+            <span class="project-tag">IAP</span>
+          </div>
+          <div class="project-card-footer">
+            <span class="project-card-more">
+              Learn More
+              <svg viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+            </span>
+            <span>AinSoft Tech</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 2: Photo Translator -->
+      <div class="project-card" data-category="utilities" data-id="photo-translator">
+        <div class="project-card-header">
+          <div class="project-icon-box">
+            <!-- Utility Icon -->
+            <svg class="project-icon" viewBox="0 0 24 24">
+              <path d="M19.14 12.94c.04-.3.06-.61.06-.94 0-.32-.02-.64-.07-.94l2.03-1.58a.49.49 0 00.12-.61l-1.92-3.32a.488.488 0 00-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54a.484.484 0 00-.48-.41h-3.84a.48.48 0 00-.48.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96a.488.488 0 00-.59.22L3.91 8.87a.49.49 0 00.12.61l2.03 1.58c-.05.3-.09.63-.09.94s.02.64.07.94l-2.03 1.58a.49.49 0 00-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.48-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47.01.59-.22l1.92-3.32c.12-.22.07-.47-.12-.61l-2.01-1.58zM12 15.6c-1.98 0-3.6-1.62-3.6-3.6s1.62-3.6 3.6-3.6 3.6 1.62 3.6 3.6-1.62 3.6-3.6 3.6z"/>
+            </svg>
+          </div>
+          <div class="project-links-direct">
+            <a href="https://play.google.com/store/apps/details?id=photo.translator.camscan.phototranslate.ocr" target="_blank" class="project-link-icon-btn" aria-label="Play Store">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19 19H5V5h7V3H5a2 2 0 00-2 2v14a2 2 0 002 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="project-card-body">
+          <h3 class="project-card-title">Photo Translator App</h3>
+          <p class="project-card-desc">OCR-based camera translation using Google ML Kit. Supports 100+ languages, offline translation history via Room, and document exports.</p>
+          <div class="project-card-tags">
+            <span class="project-tag">Kotlin</span>
+            <span class="project-tag">ML Kit OCR</span>
+            <span class="project-tag">CameraX</span>
+            <span class="project-tag">Room</span>
+          </div>
+          <div class="project-card-footer">
+            <span class="project-card-more">
+              Learn More
+              <svg viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+            </span>
+            <span>AinSoft Tech</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 3: Recovery Messages -->
+      <div class="project-card" data-category="utilities" data-id="recovery-messages">
+        <div class="project-card-header">
+          <div class="project-icon-box">
+            <svg class="project-icon" viewBox="0 0 24 24">
+              <path d="M19.14 12.94c.04-.3.06-.61.06-.94 0-.32-.02-.64-.07-.94l2.03-1.58a.49.49 0 00.12-.61l-1.92-3.32a.488.488 0 00-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54a.484.484 0 00-.48-.41h-3.84a.48.48 0 00-.48.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96a.488.488 0 00-.59.22L3.91 8.87a.49.49 0 00.12.61l2.03 1.58c-.05.3-.09.63-.09.94s.02.64.07.94l-2.03 1.58a.49.49 0 00-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.48-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47.01.59-.22l1.92-3.32c.12-.22.07-.47-.12-.61l-2.01-1.58zM12 15.6c-1.98 0-3.6-1.62-3.6-3.6s1.62-3.6 3.6-3.6 3.6 1.62 3.6 3.6-1.62 3.6-3.6 3.6z"/>
+            </svg>
+          </div>
+        </div>
+        <div class="project-card-body">
+          <h3 class="project-card-title">WhatsApp Recovery App</h3>
+          <p class="project-card-desc">Recover deleted WhatsApp chats and media. Utilizes system NotificationListenerService and background caching in Jetpack Compose UI.</p>
+          <div class="project-card-tags">
+            <span class="project-tag">Kotlin</span>
+            <span class="project-tag">Jetpack Compose</span>
+            <span class="project-tag">Services</span>
+            <span class="project-tag">SQLite</span>
+          </div>
+          <div class="project-card-footer">
+            <span class="project-card-more">
+              Learn More
+              <svg viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+            </span>
+            <span>AinSoft Tech</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 4: Status Saver -->
+      <div class="project-card" data-category="utilities" data-id="status-saver">
+        <div class="project-card-header">
+          <div class="project-icon-box">
+            <svg class="project-icon" viewBox="0 0 24 24">
+              <path d="M19.14 12.94c.04-.3.06-.61.06-.94 0-.32-.02-.64-.07-.94l2.03-1.58a.49.49 0 00.12-.61l-1.92-3.32a.488.488 0 00-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54a.484.484 0 00-.48-.41h-3.84a.48.48 0 00-.48.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96a.488.488 0 00-.59.22L3.91 8.87a.49.49 0 00.12.61l2.03 1.58c-.05.3-.09.63-.09.94s.02.64.07.94l-2.03 1.58a.49.49 0 00-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.48-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47.01.59-.22l1.92-3.32c.12-.22.07-.47-.12-.61l-2.01-1.58zM12 15.6c-1.98 0-3.6-1.62-3.6-3.6s1.62-3.6 3.6-3.6 3.6 1.62 3.6 3.6-1.62 3.6-3.6 3.6z"/>
+            </svg>
+          </div>
+          <div class="project-links-direct">
+            <a href="https://play.google.com/store/apps/details?id=whatsappstatussaver.saveit.videodownloader.statusdownloader" target="_blank" class="project-link-icon-btn" aria-label="Play Store">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19 19H5V5h7V3H5a2 2 0 00-2 2v14a2 2 0 002 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="project-card-body">
+          <h3 class="project-card-title">WhatsApp Status Saver</h3>
+          <p class="project-card-desc">Lightweight utility using Storage Access Framework (SAF) for status downloads. Features in-app media preview and auto-refresh tabs.</p>
+          <div class="project-card-tags">
+            <span class="project-tag">Kotlin</span>
+            <span class="project-tag">Jetpack Compose</span>
+            <span class="project-tag">SAF Scoped Storage</span>
+            <span class="project-tag">Glide</span>
+          </div>
+          <div class="project-card-footer">
+            <span class="project-card-more">
+              Learn More
+              <svg viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+            </span>
+            <span>AinSoft Tech</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 5: PDF Scanner -->
+      <div class="project-card" data-category="utilities" data-id="pdf-scanner">
+        <div class="project-card-header">
+          <div class="project-icon-box">
+            <svg class="project-icon" viewBox="0 0 24 24">
+              <path d="M19.14 12.94c.04-.3.06-.61.06-.94 0-.32-.02-.64-.07-.94l2.03-1.58a.49.49 0 00.12-.61l-1.92-3.32a.488.488 0 00-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54a.484.484 0 00-.48-.41h-3.84a.48.48 0 00-.48.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96a.488.488 0 00-.59.22L3.91 8.87a.49.49 0 00.12.61l2.03 1.58c-.05.3-.09.63-.09.94s.02.64.07.94l-2.03 1.58a.49.49 0 00-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.48-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47.01.59-.22l1.92-3.32c.12-.22.07-.47-.12-.61l-2.01-1.58zM12 15.6c-1.98 0-3.6-1.62-3.6-3.6s1.62-3.6 3.6-3.6 3.6 1.62 3.6 3.6-1.62 3.6-3.6 3.6z"/>
+            </svg>
+          </div>
+          <div class="project-links-direct">
+            <a href="https://play.google.com/store/apps/details?id=pdfscanner.camscanner.documentscanner.scannerapp" target="_blank" class="project-link-icon-btn" aria-label="Play Store">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19 19H5V5h7V3H5a2 2 0 00-2 2v14a2 2 0 002 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="project-card-body">
+          <h3 class="project-card-title">PDF Document Scanner</h3>
+          <p class="project-card-desc">Document camera scanner. Optimized performance by rebuilding core native C++ libraries (.so files) and resolved critical crashes.</p>
+          <div class="project-card-tags">
+            <span class="project-tag">Kotlin</span>
+            <span class="project-tag">C++ (JNI)</span>
+            <span class="project-tag">Camera API</span>
+            <span class="project-tag">PDF SDK</span>
+          </div>
+          <div class="project-card-footer">
+            <span class="project-card-more">
+              Learn More
+              <svg viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+            </span>
+            <span>AinSoft Tech</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 6: Slideshow Maker -->
+      <div class="project-card" data-category="multimedia" data-id="photo-video-slideshow">
+        <div class="project-card-header">
+          <div class="project-icon-box">
+            <svg class="project-icon" viewBox="0 0 24 24">
+              <path d="M4 4h16v12H4V4zm0-2a2 2 0 00-2 2v12a2 2 0 002 2h16a2 2 0 002-2V4a2 2 0 00-2-2H4zm1.5 18a.5.5 0 00-.5.5v1a.5.5 0 00.5.5h13a.5.5 0 00.5-.5v-1a.5.5 0 00-.5-.5h-13zM6 6h12v8H6V6zm2 1.5v5l4.5-2.5L8 7.5z"/>
+            </svg>
+          </div>
+          <div class="project-links-direct">
+            <a href="https://play.google.com/store/apps/details?id=com.videoeditor.videomaker.music.slideshow" target="_blank" class="project-link-icon-btn" aria-label="Play Store">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19 19H5V5h7V3H5a2 2 0 00-2 2v14a2 2 0 002 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="project-card-body">
+          <h3 class="project-card-title">Slideshow Creator App</h3>
+          <p class="project-card-desc">Converts image folders to stylized video slideshows with 20+ animated transitions, background audio selector, and 2K resolution exports.</p>
+          <div class="project-card-tags">
+            <span class="project-tag">Kotlin</span>
+            <span class="project-tag">FFmpeg</span>
+            <span class="project-tag">Audio Trimming</span>
+            <span class="project-tag">Compose</span>
+          </div>
+          <div class="project-card-footer">
+            <span class="project-card-more">
+              Learn More
+              <svg viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+            </span>
+            <span>AinSoft Tech</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 7: Calculator -->
+      <div class="project-card" data-category="utilities" data-id="calculator">
+        <div class="project-card-header">
+          <div class="project-icon-box">
+            <svg class="project-icon" viewBox="0 0 24 24">
+              <path d="M19.14 12.94c.04-.3.06-.61.06-.94 0-.32-.02-.64-.07-.94l2.03-1.58a.49.49 0 00.12-.61l-1.92-3.32a.488.488 0 00-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54a.484.484 0 00-.48-.41h-3.84a.48.48 0 00-.48.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96a.488.488 0 00-.59.22L3.91 8.87a.49.49 0 00.12.61l2.03 1.58c-.05.3-.09.63-.09.94s.02.64.07.94l-2.03 1.58a.49.49 0 00-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.48-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47.01.59-.22l1.92-3.32c.12-.22.07-.47-.12-.61l-2.01-1.58zM12 15.6c-1.98 0-3.6-1.62-3.6-3.6s1.62-3.6 3.6-3.6 3.6 1.62 3.6 3.6-1.62 3.6-3.6 3.6z"/>
+            </svg>
+          </div>
+          <div class="project-links-direct">
+            <a href="https://play.google.com/store/apps/details?id=scientificcalculator.calculatorapp.simplecalculator.calculator" target="_blank" class="project-link-icon-btn" aria-label="Play Store">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19 19H5V5h7V3H5a2 2 0 00-2 2v14a2 2 0 002 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="project-card-body">
+          <h3 class="project-card-title">Calculator UI Redesign</h3>
+          <p class="project-card-desc">Complete UI overhaul in Material Design 3 guidelines. Rebuilt equation history parse logic and resolved legacy floating-point bugs.</p>
+          <div class="project-card-tags">
+            <span class="project-tag">Kotlin</span>
+            <span class="project-tag">Compose</span>
+            <span class="project-tag">Material 3</span>
+            <span class="project-tag">Parser Logic</span>
+          </div>
+          <div class="project-card-footer">
+            <span class="project-card-more">
+              Learn More
+              <svg viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+            </span>
+            <span>AinSoft Tech</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 8: Kidz Buddy -->
+      <div class="project-card" data-category="other" data-id="kidz-buddy">
+        <div class="project-card-header">
+          <div class="project-icon-box">
+            <svg class="project-icon" viewBox="0 0 24 24">
+              <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H7c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.04-.42 1.99-1.07 2.75z"/>
+            </svg>
+          </div>
+        </div>
+        <div class="project-card-body">
+          <h3 class="project-card-title">Kidz Buddy Learning App</h3>
+          <p class="project-card-desc">Interactive children educational game covering alphabets, colors, and numbers. Powered by Android Text-to-Speech API voice assistance.</p>
+          <div class="project-card-tags">
+            <span class="project-tag">Kotlin</span>
+            <span class="project-tag">Android SDK</span>
+            <span class="project-tag">Text-to-Speech</span>
+            <span class="project-tag">UX Design</span>
+          </div>
+          <div class="project-card-footer">
+            <span class="project-card-more">
+              Learn More
+              <svg viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+            </span>
+            <span>Solution Surface</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 9: LT Soccer -->
+      <div class="project-card" data-category="other" data-id="lt-soccer">
+        <div class="project-card-header">
+          <div class="project-icon-box">
+            <svg class="project-icon" viewBox="0 0 24 24">
+              <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H7c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.04-.42 1.99-1.07 2.75z"/>
+            </svg>
+          </div>
+        </div>
+        <div class="project-card-body">
+          <h3 class="project-card-title">LT Soccer Chat Module</h3>
+          <p class="project-card-desc">Optimized team messaging module in coaching application using Flutter. Connected to Firebase Realtime Database for sub-second sync.</p>
+          <div class="project-card-tags">
+            <span class="project-tag">Flutter</span>
+            <span class="project-tag">Dart</span>
+            <span class="project-tag">Firebase DB</span>
+            <span class="project-tag">Optimistic UI</span>
+          </div>
+          <div class="project-card-footer">
+            <span class="project-card-more">
+              Learn More
+              <svg viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+            </span>
+            <span>Solution Surface</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Professional Experience Section -->
+  <section id="experience" class="reveal">
+    <div class="container">
+      <div class="section-title-wrapper">
+        <span class="section-subtitle">Career Path</span>
+        <h2 class="section-title">Work Experience</h2>
+      </div>
+
+      <div class="timeline">
+        <!-- Job 1 -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">Jan 2024 - Present</span>
+            <h3 class="timeline-role">Android Application Developer</h3>
+            <div class="timeline-company">AinSoft Tech <span>• Lahore, Pakistan</span></div>
+            <ul class="timeline-list">
+              <li>Architected and deployed 3+ Android applications from scratch to Google Play Store, serving <strong>100K+ combined users</strong>.</li>
+              <li>Implemented Clean Architecture and MVVM using Jetpack Compose, XML, and Coroutines, reducing bug cycles by <strong>40%</strong>.</li>
+              <li>Integrated Firebase Cloud Messaging (FCM), Realtime Database, and Authentication protocols for real-time secure features.</li>
+              <li>Applied Google AdMob and In-App Purchases (IAP), increasing application monetization revenues by <strong>20–35%</strong>.</li>
+              <li>Optimized app performance by resolving native memory leaks, resulting in a <strong>40–50% crash rate reduction</strong>.</li>
+              <li>Developed reusable UI design components, cutting developer sprint times by <strong>~25%</strong>.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Job 2 -->
+        <div class="timeline-item purple-dot">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">Dec 2022 - Dec 2023</span>
+            <h3 class="timeline-role">Android Application Developer</h3>
+            <div class="timeline-company">Solution Surface <span>• Lahore, Pakistan</span></div>
+            <ul class="timeline-list">
+              <li>Developed Android applications using Kotlin, Java, Room Database, Retrofit, and SQLite.</li>
+              <li>Built and maintained reusable UI components, ensuring consistent material theme structures and modular reusability.</li>
+              <li>Enhanced legacy applications, boosting overall stability, reducing ANR errors, and increasing user satisfaction indices by <strong>30%</strong>.</li>
+              <li>Collaborated on performance debugging, diagnostics, and Play Console release monitoring.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section id="education" class="container reveal">
+    <div class="section-title-wrapper">
+      <span class="section-subtitle">Academic Credentials</span>
+      <h2 class="section-title">Education</h2>
+    </div>
+
+    <div class="edu-card">
+      <div class="edu-icon-box">
+        <svg class="edu-icon" viewBox="0 0 24 24">
+          <path d="M12 3L1 9l11 6 9-4.91V17h2V9L12 3zM5.89 12.55L12 15.88l6.11-3.33 2.14 1.17L12 18.06l-8.25-4.34 2.14-1.17z"/>
+        </svg>
+      </div>
+      <div class="edu-info">
+        <h3 class="edu-degree">Bachelor of Science in Computational Physics</h3>
+        <div class="edu-school">University of the Punjab</div>
+        <div class="edu-meta">
+          <span>Lahore, Pakistan</span>
+          <span>Aug 2017 - Aug 2021</span>
+          <span>CGPA: <strong>3.42 / 4.00</strong></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Footer Section -->
+  <section id="contact" class="container reveal">
+    <div class="section-title-wrapper">
+      <span class="section-subtitle">Let's Connect</span>
+      <h2 class="section-title">Get In Touch</h2>
+    </div>
+
+    <div class="contact-wrapper">
+      <!-- Contact Info Details -->
+      <div class="contact-info-panel">
+        <h3>Let's talk about your project</h3>
+        <p>I am looking for new opportunities in Android App Development. If you have an opening, a project idea, or just want to connect, feel free to drop a message or reach out directly.</p>
+        
+        <div class="contact-details">
+          <!-- Email -->
+          <div class="contact-item">
+            <div class="contact-item-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            </div>
+            <div class="contact-item-details">
+              <span>Email Me</span>
+              <div class="email-copy-box">
+                <a href="mailto:jahangeerahmad1503@gmail.com" id="emailAddress">jahangeerahmad1503@gmail.com</a>
+                <button class="copy-btn" id="copyEmailBtn" aria-label="Copy Email">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Phone -->
+          <div class="contact-item">
+            <div class="contact-item-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+            </div>
+            <div class="contact-item-details">
+              <span>Call / WhatsApp</span>
+              <a href="tel:+923056214027">+923056214027</a>
+            </div>
+          </div>
+
+          <!-- Location -->
+          <div class="contact-item">
+            <div class="contact-item-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+            </div>
+            <div class="contact-item-details">
+              <span>Location</span>
+              <p>Lahore, Punjab, Pakistan</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact Form Panel -->
+      <form class="contact-form" id="contactForm">
+        <div class="form-group">
+          <label for="formName">Your Name</label>
+          <input type="text" id="formName" class="form-control" placeholder="Enter your name" required>
+        </div>
+        <div class="form-group">
+          <label for="formEmail">Your Email</label>
+          <input type="email" id="formEmail" class="form-control" placeholder="Enter your email" required>
+        </div>
+        <div class="form-group">
+          <label for="formMessage">Message</label>
+          <textarea id="formMessage" class="form-control" placeholder="Type your message here..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+        <div class="form-status" id="formStatus"></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-content">
+      <a href="#home" class="footer-logo">Jahangeer Ahmad<span>.</span></a>
+      <p class="footer-text">© 2026 Jahangeer Ahmad. All rights reserved.</p>
+      <div class="social-links">
+        <a href="https://linkedin.com/in/jahangeer-ahmad-72894b22b" target="_blank" class="social-link" aria-label="LinkedIn">
+          <svg class="social-icon" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.8v8h2.8v-4.87c0-.26.05-.52.12-.7a1.14 1.14 0 0 1 1-.77c.76 0 1 .52 1 1.29v5.05h2.8M6.5 8.37a1.37 1.37 0 1 0 0-2.75 1.37 0 0 0 0 2.75M8 18.5V10.5H5v8h3z"/></svg>
+        </a>
+        <a href="mailto:jahangeerahmad1503@gmail.com" class="social-link" aria-label="Email">
+          <svg class="social-icon" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Details Modal -->
+  <div class="modal" id="projectModal">
+    <div class="modal-overlay" id="modalOverlay"></div>
+    <div class="modal-container">
+      <div class="modal-header">
+        <div class="modal-title-box">
+          <div class="project-icon-box" id="modalIcon"></div>
+          <div>
+            <h2 class="modal-title-main" id="modalTitle">Project Title</h2>
+            <p id="modalCompany" style="color: var(--text-muted); font-size: 0.9rem; font-weight: 500;"></p>
+          </div>
+        </div>
+        <button class="modal-close-btn" id="modalClose" aria-label="Close Modal">
+          <svg viewBox="0 0 24 24"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-section">
+          <h3 class="modal-section-title">
+            <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+            Project Overview
+          </h3>
+          <p id="modalOverview" style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.7;"></p>
+        </div>
+
+        <div class="modal-section">
+          <h3 class="modal-section-title">
+            <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+            Key Highlights & Implementation
+          </h3>
+          <ul class="modal-features-list" id="modalFeatures"></ul>
+        </div>
+
+        <div class="modal-section">
+          <h3 class="modal-section-title">
+            <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H7c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.04-.42 1.99-1.07 2.75z"/></svg>
+            Technologies Used
+          </h3>
+          <div class="modal-tech-stack" id="modalTech"></div>
+        </div>
+
+        <div class="modal-actions">
+          <a href="#" target="_blank" class="btn btn-primary" id="modalPlayStoreLink">
+            View on Google Play Store
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19 19H5V5h7V3H5a2 2 0 00-2 2v14a2 2 0 002 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>

@@ -387,4 +387,43 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
+  // 8. Contact Form Handling
+  const contactForm = document.getElementById('contactForm');
+  const formStatus = document.getElementById('formStatus');
+  
+  contactForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    
+    // Grab form values (no email field)
+    const name = document.getElementById('formName').value;
+    const message = document.getElementById('formMessage').value;
+    
+    // Construct the email subject & body
+    const subject = encodeURIComponent(`Portfolio Contact from ${name}`);
+    const body = encodeURIComponent(`Name: ${name}\n\nMessage:\n${message}`);
+    
+    // Detect mobile or desktop
+    const isMobile = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
+    
+    if (isMobile) {
+      // On mobile, use native mailto link (opens default mail app like Gmail)
+      window.location.href = `mailto:jahangeerahmad1503@gmail.com?subject=${subject}&body=${body}`;
+    } else {
+      // On desktop, redirect to Gmail Web compose (bypasses need for mail client)
+      window.location.href = `https://mail.google.com/mail/?view=cm&fs=1&to=jahangeerahmad1503@gmail.com&su=${subject}&body=${body}`;
+    }
+    
+    // Show success state
+    formStatus.innerText = isMobile ? 'Redirecting to your email app...' : 'Redirecting to Gmail...';
+    formStatus.className = 'form-status success';
+    formStatus.style.display = 'block';
+    
+    // Reset Form
+    contactForm.reset();
+    
+    // Remove status message after 5 seconds
+    setTimeout(() => {
+      formStatus.style.display = 'none';
+    }, 5000);
+  });
 });

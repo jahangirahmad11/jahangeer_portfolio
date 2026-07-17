@@ -387,30 +387,4 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // 8. Contact Form Handling
-  const contactForm = document.getElementById('contactForm');
-  const formStatus = document.getElementById('formStatus');
-  
-  contactForm.addEventListener('submit', (e) => {
-    e.preventDefault();
-    
-    // Grab form values
-    const name = document.getElementById('formName').value;
-    const email = document.getElementById('formEmail').value;
-    const message = document.getElementById('formMessage').value;
-    
-    console.log('Form submission received:', { name, email, message });
-    
-    // Simulate successful API call
-    formStatus.innerText = 'Thank you! Your message has been sent successfully.';
-    formStatus.className = 'form-status success';
-    
-    // Reset Form
-    contactForm.reset();
-    
-    // Remove status message after 5 seconds
-    setTimeout(() => {
-      formStatus.style.display = 'none';
-    }, 5000);
-  });
 });

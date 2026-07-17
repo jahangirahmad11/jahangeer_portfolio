@@ -1227,6 +1227,16 @@ textarea.form-control {
   display: block;
 }
 
+.form-status.error {
+  color: #ef4444;
+  display: block;
+}
+
+.form-status.sending {
+  color: var(--text-muted);
+  display: block;
+}
+
 /* Footer */
 footer {
   padding: 3rem 0;
